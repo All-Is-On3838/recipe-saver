@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.recipiesaver.data.scraper.RecipeScraperTest" tests="7" skipped="1" failures="0" errors="0" timestamp="2026-03-13T23:00:19" hostname="LTS-ADMINs-MacBook-Pro.local" time="0.345">
+  <properties/>
+  <testcase name="parseAllFixtures_extractsRecipeData" classname="com.recipiesaver.data.scraper.RecipeScraperTest" time="0.302"/>
+  <testcase name="parseAllRecipes_cheeseburgerSoup_extractsDataAndDecodesSpecialChars" classname="com.recipiesaver.data.scraper.RecipeScraperTest" time="0.002"/>
+  <testcase name="parseTastesBetterFromScratch_bread_extractsDataAndDecodesSpecialChars" classname="com.recipiesaver.data.scraper.RecipeScraperTest" time="0.019"/>
+  <testcase name="parseAmericasTestKitchen_halibut_extractsDataAndDecodesSpecialChars" classname="com.recipiesaver.data.scraper.RecipeScraperTest" time="0.011"/>
+  <testcase name="parseMaangchi_tteokbokki_extractsDataAndDecodesSpecialChars" classname="com.recipiesaver.data.scraper.RecipeScraperTest" time="0.001"/>
+  <testcase name="parseTheWoksOfLife_salmon_extractsDataAndDecodesSpecialChars" classname="com.recipiesaver.data.scraper.RecipeScraperTest" time="0.007"/>
+  <testcase name="scrapeLiveUrls_extractsRecipeData" classname="com.recipiesaver.data.scraper.RecipeScraperTest" time="0.0">
+    <skipped/>
+  </testcase>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

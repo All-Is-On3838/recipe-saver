@@ -1,0 +1,411 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:2:1-23:12
+INJECTED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:2:1-23:12
+INJECTED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:2:1-23:12
+INJECTED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:2:1-23:12
+MERGED from [io.insert-koin:koin-androidx-compose:3.5.6] /Users/allisonli/.gradle/caches/8.9/transforms/a8b8fc310973853d4749391ce4ac44a9/transformed/koin-androidx-compose-3.5.6/AndroidManifest.xml:2:1-7:12
+MERGED from [io.insert-koin:koin-android:3.5.6] /Users/allisonli/.gradle/caches/8.9/transforms/0ed48c17df23ecba2139a00b1e063a9d/transformed/koin-android-3.5.6/AndroidManifest.xml:2:1-9:12
+MERGED from [io.coil-kt:coil-compose:2.6.0] /Users/allisonli/.gradle/caches/8.9/transforms/d08ae62aaa83bf1c67295d01d44699ef/transformed/coil-compose-2.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose-base:2.6.0] /Users/allisonli/.gradle/caches/8.9/transforms/df7ca53f3abe724cca13ee6a4a1d985f/transformed/coil-compose-base-2.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil:2.6.0] /Users/allisonli/.gradle/caches/8.9/transforms/721f5f99dbe0b7ff2ea1717bbc0b84cd/transformed/coil-2.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.6.0] /Users/allisonli/.gradle/caches/8.9/transforms/65ab8e788552d2d5a0997c39e1de2834/transformed/coil-base-2.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/allisonli/.gradle/caches/8.9/transforms/dbb28c0bc64d0db4eab25bee218dae32/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/allisonli/.gradle/caches/8.9/transforms/bfd7f8a4023aecfa5298a70a724d29f3/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common:2.8.4] /Users/allisonli/.gradle/caches/8.9/transforms/00655c698d8031cdfbccce94442365a0/transformed/navigation-common-2.8.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.8.4] /Users/allisonli/.gradle/caches/8.9/transforms/17e83b46970d56b45aff75efa1b3cc84/transformed/navigation-runtime-2.8.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.4] /Users/allisonli/.gradle/caches/8.9/transforms/f84f863c0b2249bea8774274694907c9/transformed/navigation-common-ktx-2.8.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.4] /Users/allisonli/.gradle/caches/8.9/transforms/f09360f890ef3e80343216ce546e4ea2/transformed/navigation-runtime-ktx-2.8.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.8.4] /Users/allisonli/.gradle/caches/8.9/transforms/89b5543e304ebdf7be7ec26479ec9b5a/transformed/navigation-compose-2.8.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.6.2] /Users/allisonli/.gradle/caches/8.9/transforms/320e0f841797ace78978598b815ffc97/transformed/fragment-1.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/allisonli/.gradle/caches/8.9/transforms/0e7fed8de985cc6cf4178dddc6930232/transformed/fragment-ktx-1.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity:1.9.3] /Users/allisonli/.gradle/caches/8.9/transforms/53e89f8ab26319fac56b50769a999803/transformed/activity-1.9.3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.9.3] /Users/allisonli/.gradle/caches/8.9/transforms/4a9fb6d6c81e78b9d2a789c33fce5ab9/transformed/activity-ktx-1.9.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/45df00ed2975685b12656bbdd0459409/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-compose:1.9.3] /Users/allisonli/.gradle/caches/8.9/transforms/99a7d17c3f870261225022e2c30c8820/transformed/activity-compose-1.9.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/3f2c389e5fb6af4c6a4bf1937f5f0a48/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/6677f5905cbb6c7c26ced565ae742d91/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/9293737d0e50ee09392ae9045af7c282/transformed/animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/0253701d2884d1be0158d56418fb6095/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/19edf97a316f00131c52c5119e7cbfff/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/76a20489c4d12a9d8e4226f0eec7a7ef/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/164c1d8de9880421c3181de6cdd996c5/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/33976e5c84e38a76e7ddf70571722f55/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/9fcef3e4fab247f69982e1fd8dcbd2e4/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/739055fa7b0f3b8394f5f563035d655c/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/36833215d04ea9477d3ebd6a81afde0b/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/allisonli/.gradle/caches/8.9/transforms/6c16ed1c841725abc7ba63a7da715d60/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/allisonli/.gradle/caches/8.9/transforms/7dc830247fc3f1deed31cbae57b11aae/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/allisonli/.gradle/caches/8.9/transforms/7a1f501f4051129c5f5ebd78d097f1b8/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/7b6f80887edaa0a08a670a617399cebf/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/allisonli/.gradle/caches/8.9/transforms/5aa90e6be28a8b7e7272fcf1431cff32/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/allisonli/.gradle/caches/8.9/transforms/142093d30ada369f4c96edf7899b6673/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/5736360a73a9079ee3d5515dfca8d82c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/5d45e1f601d937136ebe81bcdfb6e1ad/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/f867af9b97e25ca680d2c9cc291ec221/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/6509715176954897d9d2f7048831acc6/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/d0f31351d5d5fdf3489281f0c3192345/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/82723e85982d52c2f9b8084faf460058/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/2c79b604e51c92915ec84c4c617332d5/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/fcfe52c3eb6ab7b44466b9ddac394ef0/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/7a6eb366c70f23950014a56b00b2985e/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/e34c40ed1ac700591dcec4d76b544750/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/3a7ebc36628c0f798147e535104a32ba/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/947d38cde1ad87e1f9fd1616fc007a0a/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/825b57b86b4d068b154c1fab92dec165/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/de4fae5c852af8fce6cb80ca2d145d94/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/5cb618ef145a65d6152ce15bc271f5cf/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/9e76484afcd9809874248db6d7936302/transformed/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/0ee2d397a119bfc9bbf69469b35a498f/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/allisonli/.gradle/caches/8.9/transforms/59cdb1eef6e01bcdf83553c2c41f5a4d/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/allisonli/.gradle/caches/8.9/transforms/2777568a7ab71dcd4daf09809feb65bb/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/allisonli/.gradle/caches/8.9/transforms/0c61273bf1c7f3d3d17e45abc432229f/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/0ca26f87e2befd9ffa84450e348fb4ec/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/04e27eeb758ffc24c2e68cd72284f26c/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.15.0] /Users/allisonli/.gradle/caches/8.9/transforms/c1bb44503ab5b6bee836b93a7a3922cb/transformed/core-1.15.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/8339c3d63a93ad6a1c98d4c3f351fcf3/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.15.0] /Users/allisonli/.gradle/caches/8.9/transforms/d81ad114c17bd58985499bc3b57a8e04/transformed/core-ktx-1.15.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/allisonli/.gradle/caches/8.9/transforms/4a184a47b99d0a6ac051ab46d348f788/transformed/room-runtime-2.6.1/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/allisonli/.gradle/caches/8.9/transforms/c9998c415ae2199a8af78c3dd8de8dfa/transformed/room-ktx-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/allisonli/.gradle/caches/8.9/transforms/bc4349762efd87870934fb02136aa0a5/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/allisonli/.gradle/caches/8.9/transforms/efe1fce2c019b7822805f3f6f0f536ac/transformed/sqlite-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/allisonli/.gradle/caches/8.9/transforms/d08e71649a0026e568e5986e8630c357/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/3069616e944514d0cef2b9b579a50e42/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/allisonli/.gradle/caches/8.9/transforms/d3aeed07a85b89eb2de833ec6fd68d73/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/allisonli/.gradle/caches/8.9/transforms/11d0000500b48ef4bcbb20bb32b8ad02/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/allisonli/.gradle/caches/8.9/transforms/b230430273c9fb9b2ad455e3c1493b2b/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/c232e24eb0ed7a0abbf127bd083241ce/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/7d1d80266ade4e7bbc42e6ab8456913a/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/8fccba9a602758db8be800e88ca044c9/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/allisonli/.gradle/caches/8.9/transforms/9f70991dfa2b904153bf36ac7d512353/transformed/exifinterface-1.3.7/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/allisonli/.gradle/caches/8.9/transforms/6f88ee0b5783272d08c8020d5d4f5001/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:3:5-67
+	android:name
+		ADDED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:3:22-64
+application
+ADDED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:4:5-22:19
+INJECTED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:4:5-22:19
+MERGED from [io.insert-koin:koin-android:3.5.6] /Users/allisonli/.gradle/caches/8.9/transforms/0ed48c17df23ecba2139a00b1e063a9d/transformed/koin-android-3.5.6/AndroidManifest.xml:7:5-20
+MERGED from [io.insert-koin:koin-android:3.5.6] /Users/allisonli/.gradle/caches/8.9/transforms/0ed48c17df23ecba2139a00b1e063a9d/transformed/koin-android-3.5.6/AndroidManifest.xml:7:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/allisonli/.gradle/caches/8.9/transforms/142093d30ada369f4c96edf7899b6673/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/allisonli/.gradle/caches/8.9/transforms/142093d30ada369f4c96edf7899b6673/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/5736360a73a9079ee3d5515dfca8d82c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/5736360a73a9079ee3d5515dfca8d82c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.15.0] /Users/allisonli/.gradle/caches/8.9/transforms/c1bb44503ab5b6bee836b93a7a3922cb/transformed/core-1.15.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.15.0] /Users/allisonli/.gradle/caches/8.9/transforms/c1bb44503ab5b6bee836b93a7a3922cb/transformed/core-1.15.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/allisonli/.gradle/caches/8.9/transforms/4a184a47b99d0a6ac051ab46d348f788/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/allisonli/.gradle/caches/8.9/transforms/4a184a47b99d0a6ac051ab46d348f788/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/allisonli/.gradle/caches/8.9/transforms/d3aeed07a85b89eb2de833ec6fd68d73/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/allisonli/.gradle/caches/8.9/transforms/d3aeed07a85b89eb2de833ec6fd68d73/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/allisonli/.gradle/caches/8.9/transforms/b230430273c9fb9b2ad455e3c1493b2b/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/allisonli/.gradle/caches/8.9/transforms/b230430273c9fb9b2ad455e3c1493b2b/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.15.0] /Users/allisonli/.gradle/caches/8.9/transforms/c1bb44503ab5b6bee836b93a7a3922cb/transformed/core-1.15.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:10:9-35
+	android:label
+		ADDED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:8:9-41
+	android:roundIcon
+		ADDED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:9:9-54
+	android:icon
+		ADDED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:7:9-43
+	android:allowBackup
+		ADDED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:6:9-35
+	android:theme
+		ADDED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:11:9-49
+	android:usesCleartextTraffic
+		ADDED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:12:9-44
+	android:name
+		ADDED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:5:9-39
+activity#com.recipiesaver.MainActivity
+ADDED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:13:9-21:20
+	android:exported
+		ADDED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:15:13-36
+	android:theme
+		ADDED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:16:13-53
+	android:name
+		ADDED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:14:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:17:13-20:29
+action#android.intent.action.MAIN
+ADDED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:18:17-69
+	android:name
+		ADDED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:18:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:19:17-77
+	android:name
+		ADDED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml:19:27-74
+uses-sdk
+INJECTED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml
+INJECTED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml
+MERGED from [io.insert-koin:koin-androidx-compose:3.5.6] /Users/allisonli/.gradle/caches/8.9/transforms/a8b8fc310973853d4749391ce4ac44a9/transformed/koin-androidx-compose-3.5.6/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-androidx-compose:3.5.6] /Users/allisonli/.gradle/caches/8.9/transforms/a8b8fc310973853d4749391ce4ac44a9/transformed/koin-androidx-compose-3.5.6/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-android:3.5.6] /Users/allisonli/.gradle/caches/8.9/transforms/0ed48c17df23ecba2139a00b1e063a9d/transformed/koin-android-3.5.6/AndroidManifest.xml:5:5-44
+MERGED from [io.insert-koin:koin-android:3.5.6] /Users/allisonli/.gradle/caches/8.9/transforms/0ed48c17df23ecba2139a00b1e063a9d/transformed/koin-android-3.5.6/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.6.0] /Users/allisonli/.gradle/caches/8.9/transforms/d08ae62aaa83bf1c67295d01d44699ef/transformed/coil-compose-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.6.0] /Users/allisonli/.gradle/caches/8.9/transforms/d08ae62aaa83bf1c67295d01d44699ef/transformed/coil-compose-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.6.0] /Users/allisonli/.gradle/caches/8.9/transforms/df7ca53f3abe724cca13ee6a4a1d985f/transformed/coil-compose-base-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.6.0] /Users/allisonli/.gradle/caches/8.9/transforms/df7ca53f3abe724cca13ee6a4a1d985f/transformed/coil-compose-base-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.6.0] /Users/allisonli/.gradle/caches/8.9/transforms/721f5f99dbe0b7ff2ea1717bbc0b84cd/transformed/coil-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.6.0] /Users/allisonli/.gradle/caches/8.9/transforms/721f5f99dbe0b7ff2ea1717bbc0b84cd/transformed/coil-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.6.0] /Users/allisonli/.gradle/caches/8.9/transforms/65ab8e788552d2d5a0997c39e1de2834/transformed/coil-base-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.6.0] /Users/allisonli/.gradle/caches/8.9/transforms/65ab8e788552d2d5a0997c39e1de2834/transformed/coil-base-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/allisonli/.gradle/caches/8.9/transforms/dbb28c0bc64d0db4eab25bee218dae32/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/allisonli/.gradle/caches/8.9/transforms/dbb28c0bc64d0db4eab25bee218dae32/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/allisonli/.gradle/caches/8.9/transforms/bfd7f8a4023aecfa5298a70a724d29f3/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/allisonli/.gradle/caches/8.9/transforms/bfd7f8a4023aecfa5298a70a724d29f3/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.4] /Users/allisonli/.gradle/caches/8.9/transforms/00655c698d8031cdfbccce94442365a0/transformed/navigation-common-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.4] /Users/allisonli/.gradle/caches/8.9/transforms/00655c698d8031cdfbccce94442365a0/transformed/navigation-common-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.4] /Users/allisonli/.gradle/caches/8.9/transforms/17e83b46970d56b45aff75efa1b3cc84/transformed/navigation-runtime-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.4] /Users/allisonli/.gradle/caches/8.9/transforms/17e83b46970d56b45aff75efa1b3cc84/transformed/navigation-runtime-2.8.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.4] /Users/allisonli/.gradle/caches/8.9/transforms/f84f863c0b2249bea8774274694907c9/transformed/navigation-common-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.4] /Users/allisonli/.gradle/caches/8.9/transforms/f84f863c0b2249bea8774274694907c9/transformed/navigation-common-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.4] /Users/allisonli/.gradle/caches/8.9/transforms/f09360f890ef3e80343216ce546e4ea2/transformed/navigation-runtime-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.4] /Users/allisonli/.gradle/caches/8.9/transforms/f09360f890ef3e80343216ce546e4ea2/transformed/navigation-runtime-ktx-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.4] /Users/allisonli/.gradle/caches/8.9/transforms/89b5543e304ebdf7be7ec26479ec9b5a/transformed/navigation-compose-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.4] /Users/allisonli/.gradle/caches/8.9/transforms/89b5543e304ebdf7be7ec26479ec9b5a/transformed/navigation-compose-2.8.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.6.2] /Users/allisonli/.gradle/caches/8.9/transforms/320e0f841797ace78978598b815ffc97/transformed/fragment-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.6.2] /Users/allisonli/.gradle/caches/8.9/transforms/320e0f841797ace78978598b815ffc97/transformed/fragment-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/allisonli/.gradle/caches/8.9/transforms/0e7fed8de985cc6cf4178dddc6930232/transformed/fragment-ktx-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/allisonli/.gradle/caches/8.9/transforms/0e7fed8de985cc6cf4178dddc6930232/transformed/fragment-ktx-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.3] /Users/allisonli/.gradle/caches/8.9/transforms/53e89f8ab26319fac56b50769a999803/transformed/activity-1.9.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.3] /Users/allisonli/.gradle/caches/8.9/transforms/53e89f8ab26319fac56b50769a999803/transformed/activity-1.9.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] /Users/allisonli/.gradle/caches/8.9/transforms/4a9fb6d6c81e78b9d2a789c33fce5ab9/transformed/activity-ktx-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] /Users/allisonli/.gradle/caches/8.9/transforms/4a9fb6d6c81e78b9d2a789c33fce5ab9/transformed/activity-ktx-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/45df00ed2975685b12656bbdd0459409/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/45df00ed2975685b12656bbdd0459409/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.9.3] /Users/allisonli/.gradle/caches/8.9/transforms/99a7d17c3f870261225022e2c30c8820/transformed/activity-compose-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.3] /Users/allisonli/.gradle/caches/8.9/transforms/99a7d17c3f870261225022e2c30c8820/transformed/activity-compose-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/3f2c389e5fb6af4c6a4bf1937f5f0a48/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/3f2c389e5fb6af4c6a4bf1937f5f0a48/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/6677f5905cbb6c7c26ced565ae742d91/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/6677f5905cbb6c7c26ced565ae742d91/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/9293737d0e50ee09392ae9045af7c282/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/9293737d0e50ee09392ae9045af7c282/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/0253701d2884d1be0158d56418fb6095/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/0253701d2884d1be0158d56418fb6095/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/19edf97a316f00131c52c5119e7cbfff/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/19edf97a316f00131c52c5119e7cbfff/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/76a20489c4d12a9d8e4226f0eec7a7ef/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/76a20489c4d12a9d8e4226f0eec7a7ef/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/164c1d8de9880421c3181de6cdd996c5/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/164c1d8de9880421c3181de6cdd996c5/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/33976e5c84e38a76e7ddf70571722f55/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/33976e5c84e38a76e7ddf70571722f55/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/9fcef3e4fab247f69982e1fd8dcbd2e4/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/9fcef3e4fab247f69982e1fd8dcbd2e4/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/739055fa7b0f3b8394f5f563035d655c/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/739055fa7b0f3b8394f5f563035d655c/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/36833215d04ea9477d3ebd6a81afde0b/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/36833215d04ea9477d3ebd6a81afde0b/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/allisonli/.gradle/caches/8.9/transforms/6c16ed1c841725abc7ba63a7da715d60/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/allisonli/.gradle/caches/8.9/transforms/6c16ed1c841725abc7ba63a7da715d60/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/allisonli/.gradle/caches/8.9/transforms/7dc830247fc3f1deed31cbae57b11aae/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/allisonli/.gradle/caches/8.9/transforms/7dc830247fc3f1deed31cbae57b11aae/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/allisonli/.gradle/caches/8.9/transforms/7a1f501f4051129c5f5ebd78d097f1b8/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/allisonli/.gradle/caches/8.9/transforms/7a1f501f4051129c5f5ebd78d097f1b8/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/7b6f80887edaa0a08a670a617399cebf/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/7b6f80887edaa0a08a670a617399cebf/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/allisonli/.gradle/caches/8.9/transforms/5aa90e6be28a8b7e7272fcf1431cff32/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/allisonli/.gradle/caches/8.9/transforms/5aa90e6be28a8b7e7272fcf1431cff32/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/allisonli/.gradle/caches/8.9/transforms/142093d30ada369f4c96edf7899b6673/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/allisonli/.gradle/caches/8.9/transforms/142093d30ada369f4c96edf7899b6673/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/5736360a73a9079ee3d5515dfca8d82c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/5736360a73a9079ee3d5515dfca8d82c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/5d45e1f601d937136ebe81bcdfb6e1ad/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/5d45e1f601d937136ebe81bcdfb6e1ad/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/f867af9b97e25ca680d2c9cc291ec221/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/f867af9b97e25ca680d2c9cc291ec221/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/6509715176954897d9d2f7048831acc6/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/6509715176954897d9d2f7048831acc6/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/d0f31351d5d5fdf3489281f0c3192345/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/d0f31351d5d5fdf3489281f0c3192345/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/82723e85982d52c2f9b8084faf460058/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/82723e85982d52c2f9b8084faf460058/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/2c79b604e51c92915ec84c4c617332d5/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/2c79b604e51c92915ec84c4c617332d5/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/fcfe52c3eb6ab7b44466b9ddac394ef0/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/fcfe52c3eb6ab7b44466b9ddac394ef0/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/7a6eb366c70f23950014a56b00b2985e/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/7a6eb366c70f23950014a56b00b2985e/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/e34c40ed1ac700591dcec4d76b544750/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/e34c40ed1ac700591dcec4d76b544750/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/3a7ebc36628c0f798147e535104a32ba/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/3a7ebc36628c0f798147e535104a32ba/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/947d38cde1ad87e1f9fd1616fc007a0a/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/947d38cde1ad87e1f9fd1616fc007a0a/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/825b57b86b4d068b154c1fab92dec165/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/825b57b86b4d068b154c1fab92dec165/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/de4fae5c852af8fce6cb80ca2d145d94/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/de4fae5c852af8fce6cb80ca2d145d94/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/5cb618ef145a65d6152ce15bc271f5cf/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/5cb618ef145a65d6152ce15bc271f5cf/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/9e76484afcd9809874248db6d7936302/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/9e76484afcd9809874248db6d7936302/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/0ee2d397a119bfc9bbf69469b35a498f/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/0ee2d397a119bfc9bbf69469b35a498f/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/allisonli/.gradle/caches/8.9/transforms/59cdb1eef6e01bcdf83553c2c41f5a4d/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/allisonli/.gradle/caches/8.9/transforms/59cdb1eef6e01bcdf83553c2c41f5a4d/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/allisonli/.gradle/caches/8.9/transforms/2777568a7ab71dcd4daf09809feb65bb/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/allisonli/.gradle/caches/8.9/transforms/2777568a7ab71dcd4daf09809feb65bb/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/allisonli/.gradle/caches/8.9/transforms/0c61273bf1c7f3d3d17e45abc432229f/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/allisonli/.gradle/caches/8.9/transforms/0c61273bf1c7f3d3d17e45abc432229f/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/0ca26f87e2befd9ffa84450e348fb4ec/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/0ca26f87e2befd9ffa84450e348fb4ec/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/04e27eeb758ffc24c2e68cd72284f26c/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/04e27eeb758ffc24c2e68cd72284f26c/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.15.0] /Users/allisonli/.gradle/caches/8.9/transforms/c1bb44503ab5b6bee836b93a7a3922cb/transformed/core-1.15.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.15.0] /Users/allisonli/.gradle/caches/8.9/transforms/c1bb44503ab5b6bee836b93a7a3922cb/transformed/core-1.15.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/8339c3d63a93ad6a1c98d4c3f351fcf3/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/8339c3d63a93ad6a1c98d4c3f351fcf3/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.15.0] /Users/allisonli/.gradle/caches/8.9/transforms/d81ad114c17bd58985499bc3b57a8e04/transformed/core-ktx-1.15.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] /Users/allisonli/.gradle/caches/8.9/transforms/d81ad114c17bd58985499bc3b57a8e04/transformed/core-ktx-1.15.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/allisonli/.gradle/caches/8.9/transforms/4a184a47b99d0a6ac051ab46d348f788/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/allisonli/.gradle/caches/8.9/transforms/4a184a47b99d0a6ac051ab46d348f788/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/allisonli/.gradle/caches/8.9/transforms/c9998c415ae2199a8af78c3dd8de8dfa/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/allisonli/.gradle/caches/8.9/transforms/c9998c415ae2199a8af78c3dd8de8dfa/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/allisonli/.gradle/caches/8.9/transforms/bc4349762efd87870934fb02136aa0a5/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/allisonli/.gradle/caches/8.9/transforms/bc4349762efd87870934fb02136aa0a5/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/allisonli/.gradle/caches/8.9/transforms/efe1fce2c019b7822805f3f6f0f536ac/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/allisonli/.gradle/caches/8.9/transforms/efe1fce2c019b7822805f3f6f0f536ac/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/allisonli/.gradle/caches/8.9/transforms/d08e71649a0026e568e5986e8630c357/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/allisonli/.gradle/caches/8.9/transforms/d08e71649a0026e568e5986e8630c357/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/3069616e944514d0cef2b9b579a50e42/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/3069616e944514d0cef2b9b579a50e42/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/allisonli/.gradle/caches/8.9/transforms/d3aeed07a85b89eb2de833ec6fd68d73/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/allisonli/.gradle/caches/8.9/transforms/d3aeed07a85b89eb2de833ec6fd68d73/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/allisonli/.gradle/caches/8.9/transforms/11d0000500b48ef4bcbb20bb32b8ad02/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/allisonli/.gradle/caches/8.9/transforms/11d0000500b48ef4bcbb20bb32b8ad02/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/allisonli/.gradle/caches/8.9/transforms/b230430273c9fb9b2ad455e3c1493b2b/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/allisonli/.gradle/caches/8.9/transforms/b230430273c9fb9b2ad455e3c1493b2b/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.compose.runtime:runtime-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/c232e24eb0ed7a0abbf127bd083241ce/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/c232e24eb0ed7a0abbf127bd083241ce/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/7d1d80266ade4e7bbc42e6ab8456913a/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.5] /Users/allisonli/.gradle/caches/8.9/transforms/7d1d80266ade4e7bbc42e6ab8456913a/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/8fccba9a602758db8be800e88ca044c9/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/allisonli/.gradle/caches/8.9/transforms/8fccba9a602758db8be800e88ca044c9/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/allisonli/.gradle/caches/8.9/transforms/9f70991dfa2b904153bf36ac7d512353/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/allisonli/.gradle/caches/8.9/transforms/9f70991dfa2b904153bf36ac7d512353/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/allisonli/.gradle/caches/8.9/transforms/6f88ee0b5783272d08c8020d5d4f5001/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/allisonli/.gradle/caches/8.9/transforms/6f88ee0b5783272d08c8020d5d4f5001/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/allisonli/Documents/personal_projects/recipie_saver/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/allisonli/.gradle/caches/8.9/transforms/142093d30ada369f4c96edf7899b6673/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/5736360a73a9079ee3d5515dfca8d82c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/5736360a73a9079ee3d5515dfca8d82c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/allisonli/.gradle/caches/8.9/transforms/d3aeed07a85b89eb2de833ec6fd68d73/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/allisonli/.gradle/caches/8.9/transforms/d3aeed07a85b89eb2de833ec6fd68d73/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/allisonli/.gradle/caches/8.9/transforms/142093d30ada369f4c96edf7899b6673/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/allisonli/.gradle/caches/8.9/transforms/142093d30ada369f4c96edf7899b6673/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/allisonli/.gradle/caches/8.9/transforms/142093d30ada369f4c96edf7899b6673/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/allisonli/.gradle/caches/8.9/transforms/142093d30ada369f4c96edf7899b6673/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/allisonli/.gradle/caches/8.9/transforms/142093d30ada369f4c96edf7899b6673/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/allisonli/.gradle/caches/8.9/transforms/142093d30ada369f4c96edf7899b6673/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/allisonli/.gradle/caches/8.9/transforms/142093d30ada369f4c96edf7899b6673/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/5736360a73a9079ee3d5515dfca8d82c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/5736360a73a9079ee3d5515dfca8d82c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/allisonli/.gradle/caches/8.9/transforms/5736360a73a9079ee3d5515dfca8d82c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /Users/allisonli/.gradle/caches/8.9/transforms/c1bb44503ab5b6bee836b93a7a3922cb/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] /Users/allisonli/.gradle/caches/8.9/transforms/c1bb44503ab5b6bee836b93a7a3922cb/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /Users/allisonli/.gradle/caches/8.9/transforms/c1bb44503ab5b6bee836b93a7a3922cb/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+permission#com.recipiesaver.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /Users/allisonli/.gradle/caches/8.9/transforms/c1bb44503ab5b6bee836b93a7a3922cb/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] /Users/allisonli/.gradle/caches/8.9/transforms/c1bb44503ab5b6bee836b93a7a3922cb/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /Users/allisonli/.gradle/caches/8.9/transforms/c1bb44503ab5b6bee836b93a7a3922cb/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /Users/allisonli/.gradle/caches/8.9/transforms/c1bb44503ab5b6bee836b93a7a3922cb/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /Users/allisonli/.gradle/caches/8.9/transforms/c1bb44503ab5b6bee836b93a7a3922cb/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+uses-permission#com.recipiesaver.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /Users/allisonli/.gradle/caches/8.9/transforms/c1bb44503ab5b6bee836b93a7a3922cb/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /Users/allisonli/.gradle/caches/8.9/transforms/c1bb44503ab5b6bee836b93a7a3922cb/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] /Users/allisonli/.gradle/caches/8.9/transforms/4a184a47b99d0a6ac051ab46d348f788/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/allisonli/.gradle/caches/8.9/transforms/4a184a47b99d0a6ac051ab46d348f788/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/allisonli/.gradle/caches/8.9/transforms/4a184a47b99d0a6ac051ab46d348f788/transformed/room-runtime-2.6.1/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/allisonli/.gradle/caches/8.9/transforms/4a184a47b99d0a6ac051ab46d348f788/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/allisonli/.gradle/caches/8.9/transforms/4a184a47b99d0a6ac051ab46d348f788/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/allisonli/.gradle/caches/8.9/transforms/31a1d0a4d128532f31e169ceacfdd5d5/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
